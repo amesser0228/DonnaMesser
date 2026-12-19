@@ -60,3 +60,7 @@ li {
     font-style: italic;
     color: #333;
 }
+
+#currentHospitalDivider {
+    width: 30%;
+}
