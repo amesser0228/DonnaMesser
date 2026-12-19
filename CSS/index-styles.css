@@ -5,11 +5,11 @@ body {
   margin: 0;
     background-color: cornsilk;
     /*margin-left: 2%;*/
-    padding-right: 2%;
 }
 
 main {
   flex: 1;
+  padding-right: 2%;
 }
 
 h2 {
