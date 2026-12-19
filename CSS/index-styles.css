@@ -9,7 +9,6 @@ body {
 
 main {
   flex: 1;
-  padding-right: 2%;
 }
 
 h2 {
@@ -49,4 +48,8 @@ li {
     font: 200;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     color: darkblue;
+}
+
+main-body-div {
+    padding-right: 2%;
 }
