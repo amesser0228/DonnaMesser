@@ -55,7 +55,7 @@ li {
      padding-left: 10%;
 }
 
-#expected-transfer {
+.expected-transfer {
     font-family: 'Courier New', Courier, monospace;
     font-style: italic;
     color: #333;
