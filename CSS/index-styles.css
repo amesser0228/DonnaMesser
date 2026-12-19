@@ -51,5 +51,6 @@ li {
 }
 
 #main-body-div {
-    padding-left: 5%;
+    margin-left: 5%;
+    width: 95%;
 }
