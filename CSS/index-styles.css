@@ -64,3 +64,14 @@ li {
 #currentHospitalDivider {
     width: 50%;
 }
+
+#updateCounter {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: darkgray;
+}
+
+#last-updated {
+    font-family: 'Courier New', Courier, monospace;
+    color:crimson;
+    font-weight: bold;
+}
