@@ -65,6 +65,10 @@ li {
     width: 50%;
 }
 
+#pageLastUpdated {
+    text-align: center;
+}
+
 #updateCounter {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: darkgray;
