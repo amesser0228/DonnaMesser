@@ -29,9 +29,9 @@ h4 {
 }
 
 hr {
-    border: 0;
+    border: solid;
     height: 1px;
-    background: #333;
+    color: brown;
     margin: 20px 0;
 }
 
