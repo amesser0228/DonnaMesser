@@ -30,7 +30,7 @@ h4 {
 
 hr {
     border: solid;
-    color: brown;
+    color: darkgreen;
     margin: 20px 0;
 }
 
@@ -40,7 +40,7 @@ footer {
 }
 
 li {
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     color: brown;
 }
 
@@ -61,7 +61,7 @@ li {
     color: #333;
 }
 
-#currentHospitalDivider {
+.medicalInfolDivider {
     width: 50%;
 }
 
