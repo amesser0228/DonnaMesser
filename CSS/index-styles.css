@@ -73,6 +73,7 @@ li {
     font-family: 'Courier New', Courier, monospace;
     font-style: italic;
     color: #333;
+    display: inline;
 }
 
 .medicalInfolDivider {
