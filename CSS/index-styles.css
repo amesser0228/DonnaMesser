@@ -107,3 +107,9 @@ li {
     font-size: 14px;
     display: inline;
 }
+
+.visiting-hours {
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    color: #333;
+}
