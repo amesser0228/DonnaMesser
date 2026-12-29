@@ -128,8 +128,6 @@ li {
     size: 5%;
     display: flex;
     justify-content: center;
-    border: solid;
-    border-width: 3px;
 }
 
 #family-picture {
