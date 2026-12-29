@@ -125,8 +125,9 @@ li {
 }
 
 #site-picture {
-    size: 10%;
-    text-align: center;
+    size: 5%;
+    display: flex;
+    justify-content: center;
     border: solid;
     border-width: 3px;
 }
