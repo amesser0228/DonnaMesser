@@ -123,3 +123,10 @@ li {
 .cancer-diagnosis {
     color: red;
 }
+
+#site-picture {
+    size: 10%;
+    text-align: center;
+    border: solid;
+    border-width: 3px;
+}
