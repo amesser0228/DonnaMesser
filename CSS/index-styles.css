@@ -125,12 +125,12 @@ li {
 }
 
 #site-picture {
-    size: 5%;
     display: flex;
     justify-content: center;
 }
 
 #family-picture {
+    width: 300px;
     border: solid;
     border-width: 3px;
 }
