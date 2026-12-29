@@ -115,6 +115,7 @@ li {
 }
 
 .updated-diagnostics {
-
-    
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    color: #333;
 }
